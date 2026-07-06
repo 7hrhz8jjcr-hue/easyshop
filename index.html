@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>easyshop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>easyshop</h1>
+    <p>Simple frontend for the EasyShop project</p>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Products</h2>
+      <ul id="product-list"></ul>
+    </section>
+  </main>
+
+  <script>
+    // Minimal client-side scaffold — replace with real data/fetches
+    const products = [
+      { id: 1, name: "Sample product", price: "$9.99" }
+    ];
+    const list = document.getElementById('product-list');
+    products.forEach(p => {
+      const li = document.createElement('li');
+      li.textContent = `${p.name} — ${p.price}`;
+      list.appendChild(li);
+    });
+  </script>
+</body>
+</html>
